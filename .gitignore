@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+
+# generated datasets / outputs
+processed_images/
+*.npy
+*.pkl
+*.png
+
+# generated result tables
+labels_balanced.csv
+image_names_balanced.csv
+selected_features.csv
+*_results.csv
+*_summary.csv
+*_crosstab.csv
+umap_*.csv
